@@ -15,3 +15,10 @@ pair/log_hetero_*.txt
 pair/log_eG.py_*.txt
 pair/eG_runs/
 pair/log_screen_*.txt
+
+# LaTeX build artifacts and figure previews
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*Notes.bib
+paper/figs/*.png
