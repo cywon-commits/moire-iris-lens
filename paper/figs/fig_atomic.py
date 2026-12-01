@@ -41,6 +41,12 @@ for j,(nm,sub,fn) in enumerate(cases):
             if dsc<0 or sg<0: continue
             rp=np.sqrt((sg+np.sqrt(dsc))/2); e=b/(rp-R2*np.exp(1j*ph)/rp); zz=rp*e/abs(e)
             if abs(zz.real)<57 and abs(zz.imag)<57: ax.plot(zz.real,zz.imag,'o',ms=6.5,mfc='none',mec='#7fdbff',mew=0.7)
+    # outline of the defect region drawn in the atomic panel above (same length unit a)
+    rings={0:[(0,np.sqrt(6.4**2-0.3*6.4**2))],1:[(0,np.sqrt(4/0.13)*1.13)],2:[(0,5.0)],
+           3:[(-10,np.sqrt(6.1**2-0.3*6.1**2)),(10,np.sqrt(0.3*6.1**2/2/0.2)*1.2)],4:[(0,2.0)]}[j]
+    tt=np.linspace(0,2*np.pi,200)
+    for cx,rr in rings:
+        c=cx*np.exp(1j*th/2); ax.plot(c.real+rr*np.cos(tt),c.imag+rr*np.sin(tt),'--',color='#2ecc71',lw=0.9,dashes=(2.2,1.6))
     ax.set_xlim(-60,60); ax.set_ylim(-60,60); ax.set_xticks([]); ax.set_yticks([])
     ax.text(0.5,-0.03,verdict[j],transform=ax.transAxes,ha='center',va='top',fontsize=6.6,linespacing=1.15)
     print(nm,'C=',np.round(C,2),'R=',np.round(np.sqrt(abs(C)/th),1) if C!=0 else 0)
