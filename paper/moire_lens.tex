@@ -83,7 +83,12 @@ The registry potential is
 \begin{equation}
 V(u)=V_0\sum_{\bm G}\big(1-\cos\bm G\cdot u\big)+V_3\sum_{\bm G}\sin\bm G\cdot u ,
 \end{equation}
-where $\bm G$ runs over three reciprocal vectors of the triangular lattice $\Lambda$ (lattice constant $a=1$, cell area $A_c=\sqrt3/2$) and $V_3=\sqrt3V_0$. This honeycomb-type registry has a maximum at $c_{\rm AA}=(a_1+a_2)/3$ (AA stacking) and degenerate minima at AB and BA. It is $C_6$ symmetric about AA, including layer exchange $u\to-u$, and has a mirror symmetry~\cite{Popov2011,Nam2017}.
+where $\bm G$ runs over three reciprocal vectors of the triangular lattice $\Lambda$ (lattice constant $a=1$, cell area $A_c=\sqrt3/2$) and $V_3=\sqrt3V_0$. This honeycomb-type registry has a maximum at $c_{\rm AA}=(a_1+a_2)/3$ (AA stacking) and degenerate minima at AB and BA. It is $C_6$ symmetric about AA, including layer exchange $u\to-u$, and has a mirror symmetry~\cite{Popov2011,Nam2017}. Since $1-\cos x+\sqrt3\sin x=1-2\cos(x+\pi/3)$, the potential is a single harmonic centered on AA,
+\begin{equation}
+V(u)=3V_0+2V_0\sum_{\bm G}\cos\big[\bm G\cdot(u-c_{\rm AA})\big],
+\label{eq:Vstar}
+\end{equation}
+with $V_{\rm AB}=V_{\rm BA}=0$, $V_{\rm SP}=V_0$ at the saddle between AB and BA, and $V_{\rm AA}=9V_0$. It is the most general registry energy that keeps only the shortest star of reciprocal vectors and is symmetric under layer exchange; only the amplitude is free. Harmonics with $\bm G_i-\bm G_j$ or $2\bm G_i$ are omitted. They decay roughly as $e^{-|\bm G|d}$ with the interlayer distance $d$ and are small corrections in fits to the stacking-fault energy of bilayer graphene, whose ratio $(V_{\rm SP}-V_{\rm AB})/(V_{\rm AA}-V_{\rm AB})$ is close to the single-harmonic value $1/9$~\cite{Popov2011,Nam2017}. Higher harmonics would change this ratio and thereby the width, energy and character dependence of the walls, and hence quantities such as the screening of Sec.~\ref{sec:screen}, but not the topological results or the lens map, which require only that AA is the maximum, AB and BA the degenerate minima, and SP the saddle. Heterostructures with inequivalent AB and BA stackings need a phase-shifted harmonic and are discussed in Sec.~\ref{sec:disc}.
 
 \emph{Iris defects.} A defect at $z_k$ is a disk of radius $r_h$ removed from the energy. A penalty fixes the mean normal and tangential displacement of its rim, $\langle\delta u\cdot n\rangle=-{\rm Re}\,C/r_h$ and $\langle\delta u\cdot t\rangle=-{\rm Im}\,C/r_h$, while the rim shape is free. The complex charge $C$ combines an area deficit ($C>0$, a ``closed iris''), an inserted area ($C<0$), and a rim rotation or point torque (${\rm Im}\,C\ne0$). In an infinite medium the equilibrium field is
 \begin{equation}
